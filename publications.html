@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-view="publications">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications | Reza H. Mogavi, PhD</title>
+<meta name="description" content="Publications by Reza H. Mogavi: journal articles, conference papers, chapters, and preprints in human-computer interaction and human-centred AI.">
+<meta name="author" content="Reza H. Mogavi">
+<link rel="canonical" href="https://rezamogavi.com/publications.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Publications | Reza H. Mogavi, PhD">
+<meta property="og:description" content="Publications by Reza H. Mogavi: journal articles, conference papers, chapters, and preprints in human-computer interaction and human-centred AI.">
+<meta property="og:url" content="https://rezamogavi.com/publications.html">
+<meta property="og:image" content="https://rezamogavi.com/portrait.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%232b44d6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='42' fill='%23fff'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&amp;family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&amp;display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root {
+  /* Layout: a menu across the top and one reading column. Each menu item is its own page (a "view");
+     the home page holds the name, portrait, brain and bio.
+     Prose is set in the serif, records (lists, citations, navigation) in the sans.
+     Blue is for links only; yellow marks awards, like a highlighter on a CV. */
+  --paper: #ffffff;
+  --ink: #1b1e24;
+  --muted: #5b6370;
+  --rule: #e1e4e9;
+  --link: #2b44d6;
+  --mark: #ffe873;
+  --mark-ink: #1b1e24;
+  --serif: "STIX Two Text", "STIXGeneral", Georgia, "Times New Roman", serif;
+  --sans: "Atkinson Hyperlegible", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #13161c; --ink: #e9ebef; --muted: #9ba3ae; --rule: #2b313b;
+    --link: #a8b6ff; --mark: #4d4212; --mark-ink: #ffe693;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #13161c; --ink: #e9ebef; --muted: #9ba3ae; --rule: #2b313b;
+  --link: #a8b6ff; --mark: #4d4212; --mark-ink: #ffe693;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+[hidden] { display: none !important; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--mark); color: var(--mark-ink); }
+mark { background: var(--mark); color: var(--mark-ink); padding: .05em .35em; border-radius: 2px; white-space: nowrap; }
+small { font-size: inherit; color: var(--muted); }
+
+.skip { position: absolute; left: -999px; top: 0; padding: .5rem 1rem; background: var(--ink); color: var(--paper); }
+.skip:focus { left: 1rem; top: 1rem; z-index: 5; }
+
+.page { max-width: 51rem; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 2.5rem) 3.5rem; }
+
+/* Menu */
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 2rem; padding: 1.4rem 0 1.1rem; border-bottom: 1px solid var(--rule); }
+.top .me { font: 600 1.15rem/1.3 var(--serif); color: var(--ink); text-decoration: none; }
+.top ul { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; font-size: .98rem; }
+.top ul a { color: var(--muted); text-decoration: none; padding-bottom: .15rem; border-bottom: 2px solid transparent; }
+.top ul a:hover { color: var(--ink); }
+.top ul a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+[data-view="home"] .top .me { display: none; }
+
+/* Pages: with scripts on, one view shows at a time; without scripts they stack as one long page. */
+main { min-width: 0; }
+.view { padding-top: 3rem; }
+.view + .view { margin-top: 3.5rem; border-top: 1px solid var(--rule); }
+[data-view="home"] #home, [data-view="research"] #research, [data-view="publications"] #publications,
+[data-view="teaching"] #teaching, [data-view="service"] #service, [data-view="recognition"] #recognition { display: block; }
+.pt { font: 600 clamp(2.1rem, 4.5vw, 2.9rem)/1.08 var(--serif); letter-spacing: -.012em; margin: 0 0 1.75rem; }
+.pt:focus, h1:focus { outline: none; }
+
+/* Home */
+.intro { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); column-gap: 1.75rem; align-items: center; margin-bottom: 1.25rem; }
+.portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.reach { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; font-size: .95rem; line-height: 1.5; }
+.reach a { overflow-wrap: anywhere; }
+h1 { font: 600 clamp(2.5rem, 5.5vw, 3.75rem)/1.05 var(--serif); letter-spacing: -.015em; margin: 0 0 .7rem; text-wrap: balance; }
+h2 { font: 600 1.75rem/1.2 var(--serif); margin: 0 0 1.25rem; text-wrap: balance; }
+h3 { font: 700 1rem/1.4 var(--sans); margin: 2.25rem 0 .75rem; }
+.prose p, p.lead { font-family: var(--serif); font-size: 1.125rem; line-height: 1.6; margin: 0 0 1.1em; text-wrap: pretty; }
+p.lead { font-size: 1.4rem; line-height: 1.4; }
+.prose, p.lead { max-width: 40rem; }
+.prose > :last-child { margin-bottom: 0; }
+
+/* Brain: a rotatable figure under the name. Human half is stippled like an anatomical engraving,
+   artificial half is a wireframe. Hovering either half shows the research question behind it. */
+.brainbox { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1.5rem; align-items: center; margin: 0 0 2rem; }
+.stage canvas { display: block; width: 100%; height: 24rem; cursor: grab; touch-action: pan-y; }
+.stage canvas.dragging { cursor: grabbing; }
+.readout button { font: inherit; color: var(--ink); background: none; border: 0; border-radius: 0; padding: 0; text-align: left; cursor: pointer; }
+.readout .halves { display: grid; gap: .2rem; justify-items: start; }
+.readout .halves button { font: 400 1.35rem/1.25 var(--serif); }
+.readout .halves i { color: var(--muted); }
+.readout.picked button { color: var(--muted); }
+.readout.picked button.on { color: var(--ink); }
+.detail { min-height: 6.5rem; margin: .9rem 0 .8rem; padding-top: .9rem; border-top: 2px solid var(--ink); }
+.detail p { font: 400 1.02rem/1.5 var(--serif); margin: 0; }
+.detail p.idle { color: var(--muted); }
+.detail b { font: 700 .8rem/1 var(--sans); color: var(--muted); margin-right: .45em; }
+.detail.swap p { animation: rise .3s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(.45rem); } to { opacity: 1; transform: none; } }
+
+/* Research: the two questions sit side by side, each under the half of the chiasmus it answers. */
+.questions { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 2.5rem; margin: 1.75rem 0 2.75rem; }
+.q { border-top: 2px solid var(--ink); padding-top: .9rem; }
+.q h3 { font: 400 1.45rem/1.2 var(--serif); margin: 0 0 .7rem; }
+.q h3 i { color: var(--muted); }
+.q p { font: 400 1.0625rem/1.55 var(--serif); margin: 0; }
+.q b { font: 700 .8rem/1 var(--sans); color: var(--muted); margin-right: .45em; }
+.pillars { margin: 1.1rem 0 1.25rem; display: grid; gap: .8rem; font-family: var(--serif); font-size: 1.125rem; line-height: 1.6; }
+.pillars dt { display: inline; font-weight: 600; }
+.pillars dt::after { content: ". "; }
+.pillars dd { display: inline; margin: 0; }
+
+/* Publications */
+.filters { display: none; flex-wrap: wrap; gap: .35rem 1.25rem; margin: 0 0 .25rem; font-size: .95rem; }
+.js .filters { display: flex; }
+.filters button { font: inherit; color: var(--muted); background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; padding: .2rem 0; cursor: pointer; }
+.filters button span { font-size: .85em; font-variant-numeric: tabular-nums; margin-left: .3em; }
+.filters button:hover { color: var(--ink); }
+.filters button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.15rem; }
+.pub { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: .75rem; }
+.pub .y { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; padding-top: .22rem; }
+.pub .y.rep { color: transparent; user-select: none; }
+.pub .t { font: 400 1.09rem/1.4 var(--serif); color: var(--ink); text-decoration-color: var(--rule); }
+.pub .t:hover { color: var(--link); text-decoration-color: currentColor; text-decoration-thickness: 1px; }
+.pub .m { font-size: .9rem; line-height: 1.55; color: var(--muted); margin: .25rem 0 0; }
+.pub .m b { color: var(--ink); font-weight: 700; }
+
+/* Two-part lists: courses, service, recognition */
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.list li { display: grid; grid-template-columns: 8.75rem minmax(0, 1fr); column-gap: .75rem; }
+.list.codes li { grid-template-columns: 6.5rem minmax(0, 1fr); }
+.list .k { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; padding-top: .1rem; }
+
+footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; }
+
+@media (max-width: 44rem) {
+  .view { padding-top: 2rem; }
+  .intro { grid-template-columns: 5.5rem minmax(0, 1fr); column-gap: 1.1rem; }
+  .questions { grid-template-columns: 1fr; }
+  .brainbox { grid-template-columns: 1fr; gap: .5rem; }
+  .stage canvas { height: 20rem; }
+  .detail { min-height: 6rem; }
+}
+@media (max-width: 30rem) {
+  .list li, .list.codes li { grid-template-columns: 1fr; }
+  .list { gap: .7rem; }
+  p.lead { font-size: 1.25rem; }
+}
+@media print {
+  .top ul, .filters, .skip, .brainbox { display: none !important; }
+  .js .view { display: block !important; }
+  .js .view + .view { margin-top: 2rem; border-top: 1px solid var(--rule); }
+  a { color: inherit; }
+  .pub .y.rep { color: var(--muted); }
+  .pub, .list li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+  <nav class="top" aria-label="Pages">
+    <a class="me" href="./">Reza H. Mogavi, PhD</a>
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html" aria-current="page">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="recognition.html">Recognition</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <section class="view" id="publications">
+      <h1 class="pt">Publications</h1>
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button type="button" data-f="all" aria-pressed="true">All<span>43</span></button>
+        <button type="button" data-f="journal" aria-pressed="false">Journal articles<span>12</span></button>
+        <button type="button" data-f="conference" aria-pressed="false">Conference papers<span>26</span></button>
+        <button type="button" data-f="other" aria-pressed="false">Chapters, workshops, preprints<span>5</span></button>
+        <button type="button" data-f="award" aria-pressed="false">Award-winning<span>4</span></button>
+      </div>
+<div class="pubgroup" data-g="journal">
+<h3>Journal articles</h3>
+<ol class="pubs">
+<li class="pub" data-t="journal"><span class="y">2026</span><div><a class="t" href="https://psycnet.apa.org/fulltext/2028-47349-001.html">Voice can help and hurt AI empathy: How context shapes the effects of vocal delivery</a><p class="m">Wenger, J. D., Cameron, D., <b>Mogavi, R. H.</b>, &amp; Inzlicht, M. <i>Technology, Mind, and Behavior</i>.</p></div></li>
+<li class="pub" data-t="journal"><span class="y rep">2026</span><div><a class="t" href="https://arxiv.org/abs/2608.00313">Theory, experience, and instinct: A glimpse into AAA game processes and how UX leaders navigate pre-production</a><p class="m">Randelshofer, I., Tu, J., Cao, Y., <b>Mogavi, R. H.</b>, Mäkelä, V., &amp; Nacke, L. E. <i>Proceedings of the ACM on Human-Computer Interaction</i>, CHI PLAY, to appear. Preprint on arXiv.</p></div></li>
+<li class="pub" data-t="journal"><span class="y">2025</span><div><a class="t" href="https://doi.org/10.1080/10447318.2025.2549073">Who is responsible when AI fails? Mapping causes, entities, and consequences of AI privacy and ethical incidents</a><p class="m">Hadan, H., <b>Mogavi, R. H.</b>, Zhang-Kennedy, L., &amp; Nacke, L. E. <i>International Journal of Human–Computer Interaction</i>.</p></div></li>
+<li class="pub" data-t="journal"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1145/3711087">The Jade Gateway to trust: Exploring how socio-cultural perspectives shape trust within Chinese NFT communities</a><p class="m">Cao, Y.-F., <b>Mogavi, R. H.</b>, Xia, M., Lo, L. Y.-H., Zhang, X., Lou, M.-J., Nacke, L. E., Wang, Y., &amp; Qu, H. <i>Proceedings of the ACM on Human-Computer Interaction</i>, 9(CSCW1).</p></div></li>
+<li class="pub" data-t="journal"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1016/j.actpsy.2025.105418">The role and scope of gamification in education: A scientometric literature review</a><p class="m">Gini, F., Bassanelli, S., Bonetti, F., <b>Mogavi, R. H.</b>, Bucchiarone, A., &amp; Marconi, A. <i>Acta Psychologica</i>, 259, 105418.</p></div></li>
+<li class="pub" data-t="journal"><span class="y">2024</span><div><a class="t" href="https://doi.org/10.1016/j.chbah.2024.100095">The great AI witch hunt: Reviewers' perception and (mis)conception of generative AI in research writing</a><p class="m">Hadan, H., Wang, D. M., <b>Mogavi, R. H.</b>, Tu, J., Zhang-Kennedy, L., &amp; Nacke, L. E. <i>Computers in Human Behavior: Artificial Humans</i>, 2(2), 100095.</p></div></li>
+<li class="pub" data-t="journal" data-award><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1145/3677106">The Jade Gateway to exergaming: How socio-cultural factors shape exergaming among East Asian older adults</a><p class="m"><b>Mogavi, R. H.</b>, Son, J., Yang, S., Wang, D. M., Choong, L., Alhilal, A., Zhou, P. Y., Hui, P., &amp; Nacke, L. E. <i>Proceedings of the ACM on Human-Computer Interaction</i>, 8(CHI PLAY), 1–34. <mark>Best Paper Honorable Mention</mark>.</p></div></li>
+<li class="pub" data-t="journal"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1016/j.chbah.2023.100027">ChatGPT in education: A blessing or a curse? A qualitative study exploring early adopters' utilization and perceptions</a><p class="m"><b>Mogavi, R. H.</b>, Deng, C., Kim, J. J., Zhou, P., Kwon, Y. D., Metwally, A. H. S., Tlili, A., Bassanelli, S., Bucchiarone, A., Gujar, S., Nacke, L. E., &amp; Hui, P. <i>Computers in Human Behavior: Artificial Humans</i>, 2(1), 100027.</p></div></li>
+<li class="pub" data-t="journal" data-award><span class="y">2022</span><div><a class="t" href="https://doi.org/10.1145/3555124">What do users think of promotional gamification schemes? A qualitative case study in a question answering website</a><p class="m"><b>Mogavi, R. H.</b>, Zhang, Y., Haq, E.-U., Wu, Y., Hui, P., &amp; Ma, X. <i>Proceedings of the ACM on Human-Computer Interaction</i>, 6(CSCW2), 1–34. <mark>Method Recognition Award</mark>.</p></div></li>
+<li class="pub" data-t="journal"><span class="y rep">2022</span><div><a class="t" href="https://doi.org/10.1145/3555553">More gamification is not always better: A case study of promotional gamification in a question answering website</a><p class="m"><b>Mogavi, R. H.</b>, Haq, E.-U., Gujar, S., Hui, P., &amp; Ma, X. <i>Proceedings of the ACM on Human-Computer Interaction</i>, 6(CSCW2), 1–32.</p></div></li>
+<li class="pub" data-t="journal"><span class="y">2021</span><div><a class="t" href="https://doi.org/10.1145/3449086">Characterizing student engagement moods for dropout prediction in question pool websites</a><p class="m"><b>Mogavi, R. H.</b>, Ma, X., &amp; Hui, P. <i>Proceedings of the ACM on Human-Computer Interaction</i>, 5(CSCW1), 1–22.</p></div></li>
+<li class="pub" data-t="journal"><span class="y">2013</span><div><a class="t" href="https://doi.org/10.1007/s11227-012-0835-1">A new high performance approach: Merging optimal multicast sessions for supporting multisource routing</a><p class="m">Heydarian, M., &amp; <b>Mogavi, R. H.</b> <i>The Journal of Supercomputing</i>, 63(3), 871–896.</p></div></li>
+</ol>
+</div>
+<div class="pubgroup" data-g="conference">
+<h3>Conference papers</h3>
+<ol class="pubs">
+<li class="pub" data-t="conference"><span class="y">2026</span><div><a class="t" href="https://opus4.kobv.de/opus4-htw-saar/frontdoor/index/index/docId/1540">Informational or controlling? Understanding how badge implementation shapes performance and user experience in gamification</a><p class="m">Altmeyer, M., Elbitar, A., <b>Mogavi, R. H.</b>, Metwally, A. H. S., Bassanelli, S., &amp; Nacke, L. E. <i>Mensch und Computer (MuC '26)</i>, in cooperation with ACM SIGCHI.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2026</span><div><a class="t" href="https://doi.org/10.1007/978-3-032-30408-7_15">Last week with ChatGPT: A Weibo study on social perspective regarding ChatGPT for education and beyond</a><p class="m">Tian, Y., Tong, C., Lee, L.-H., <b>Mogavi, R. H.</b>, Liao, Y., &amp; Zhou, P. <i>HCI International 2026</i>, 262–284.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2026</span><div><a class="t" href="https://doi.org/10.1007/978-3-032-30405-6_8">Learning the ropes: Rethinking interactive training for safety-critical work</a><p class="m">Shanmugalingam, J., <b>Mogavi, R. H.</b>, Lario, D., &amp; Nacke, L. E. <i>HCI International 2026</i>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2026</span><div><a class="t" href="https://doi.org/10.1145/3772363.3799318">Theory, experience, and instinct: How AAA game studio UX leaders navigate pre-production</a><p class="m">Randelshofer, I., Tu, J., Cao, Y.-F., <b>Mogavi, R. H.</b>, Mäkelä, V., &amp; Nacke, L. E. <i>CHI EA '26</i>, 1–7.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2025</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-93567-1_8">Artificial human lecturers: Initial findings from Asia's first AI lecturers in class to promote innovation in education</a><p class="m">Pang, C. C., Zhao, Y., Yin, Z., Sun, J., <b>Mogavi, R. H.</b>, &amp; Hui, P. <i>HCI International 2025</i>, 105–124.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-92578-8_17">Deepfake in the metaverse: An outlook survey</a><p class="m">Wu, H., Liao, Y., <b>Mogavi, R. H.</b>, Hui, P., &amp; Zhou, P. Y. <i>HCI International 2025</i>, 253–267.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-92578-8_8">User-centered trustworthy AI metrics in the metaverse</a><p class="m">Zhou, P. Y., Finley, B., Lee, L.-H., <b>Mogavi, R. H.</b>, &amp; Hui, P. <i>HCI International 2025</i>, 105–120.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2025</span><div><a class="t" href="https://ieeexplore.ieee.org/document/10972885">Lie detection in social VR using multimodal data</a><p class="m">Cheung, C. C. S., Alhilal, A., Agrawal, K., Yin, Z., <b>Mogavi, R. H.</b>, &amp; Hui, P. <i>IEEE VR 2025</i>, 1274–1275.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1145/3706598.3713937">From solo to social: Exploring the dynamics of player cooperation in a co-located cooperative exergame</a><p class="m">Wang, D. M., Cmentowski, S., <b>Mogavi, R. H.</b>, Senthil Nathan, K., Kukshinov, E., Tu, J., &amp; Nacke, L. E. <i>CHI '25</i>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2025</span><div><a class="t" href="https://doi.org/10.1145/3706598.3713543">Designing biofeedback board games: The impact of heart rate on player experience</a><p class="m">Tu, J., Kukshinov, E., <b>Mogavi, R. H.</b>, Wang, D. M., &amp; Nacke, L. E. <i>CHI '25</i>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2024</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-60692-2_12">Making learning engaging and productive: SimLab, a VR lab to bridge between classroom theory and industrial practice in chemical engineering education</a><p class="m">Son, J., Alhilal, A., <b>Mogavi, R. H.</b>, Braud, T., &amp; Hui, P. <i>HCI International 2024</i>, 160–179.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-60692-2_3">Long-term gamification: A survey</a><p class="m">Huang, L., Deng, C., Hoffman, J., <b>Mogavi, R. H.</b>, Kim, J. J., &amp; Hui, P. <i>HCI International 2024</i>, 32–43.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1145/3643834.3661548">Disembodied, asocial, and unreal: How users reinterpret designed affordances of social VR</a><p class="m">Kukshinov, E., Harley, D., Szita, K., <b>Mogavi, R. H.</b>, MacArthur, C., &amp; Nacke, L. E. <i>DIS '24</i>, 1914–1925.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-60695-3_11">Which exergame is better for older adults? An exploratory study on user perspectives of virtual reality, ExerCube, and 2D exergames</a><p class="m">Deng, C., Hoffman, J., <b>Mogavi, R. H.</b>, Son, J., Yang, S., &amp; Hui, P. <i>HCI in Games 2024</i>, 161–176.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1145/3678884.3681897">From prompt to metaverse: User perceptions of personalized spaces crafted by generative AI</a><p class="m">Yang, S., Tsui, Y. H., Wang, X., Alhilal, A., <b>Mogavi, R. H.</b>, Wang, X., &amp; Hui, P. <i>CSCW Companion '24</i>, 497–504.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1145/3613904.3642807">Charting the future of AI in project-based learning: A co-design exploration with students</a><p class="m">Zheng, C., Yuan, K., Guo, B., <b>Mogavi, R. H.</b>, Peng, Z., Ma, S., &amp; Ma, X. <i>CHI '24</i>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2024</span><div><a class="t" href="https://doi.org/10.1145/3625007.3627595">Understanding characteristics of catalyst users in the WallStreetBets community</a><p class="m">Haq, E.-U., Zhu, Y., Lin, Z., Weng, H., Tyson, G., Lee, L.-H., <b>Mogavi, R. H.</b>, Braud, T., &amp; Hui, P. <i>ASONAM '23</i>, 320–324.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2023</span><div><a class="t" href="https://doi.org/10.1145/3573051.3596185">Envisioning an inclusive metaverse: Student perspectives on accessible and empowering metaverse-enabled learning</a><p class="m"><b>Mogavi, R. H.</b>, Hoffman, J., Deng, C., Du, Y., Haq, E.-U., &amp; Hui, P. <i>Learning @ Scale '23</i>, 346–353.</p></div></li>
+<li class="pub" data-t="conference" data-award><span class="y rep">2023</span><div><a class="t" href="https://doi.org/10.1007/978-3-031-35979-8_17">Your favorite gameplay speaks volumes about you: Predicting user behavior and hexad type</a><p class="m"><b>Mogavi, R. H.</b>, Deng, C., Hoffman, J., Haq, E.-U., Gujar, S., Bucchiarone, A., &amp; Hui, P. <i>HCI in Games 2023</i>, 210–228. <mark>Best Paper Award</mark>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2023</span><div><a class="t" href="https://doi.org/10.1145/3543507.3587432">Tangible web: An interactive immersion virtual reality creativity system that travels across reality</a><p class="m">Yang, S., Gao, Z., <b>Mogavi, R. H.</b>, Hui, P., &amp; Braud, T. <i>The Web Conference (WWW '23)</i>, 3915–3922.</p></div></li>
+<li class="pub" data-t="conference"><span class="y rep">2023</span><div><a class="t" href="https://doi.org/10.1109/ASONAM55673.2022.10068611">Exploring mental health communications among Instagram coaches</a><p class="m">Haq, E.-U., Lee, L.-H., Tyson, G., <b>Mogavi, R. H.</b>, Braud, T., &amp; Hui, P. <i>ASONAM '22</i>, 218–225.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2022</span><div><a class="t" href="https://doi.org/10.1145/3543434.3543642">Tips, tidings, and tech: Governmental communication on Facebook during the COVID-19 pandemic</a><p class="m">Haq, E.-U., Braud, T., Lee, L.-H., <b>Mogavi, R. H.</b>, Zhang, H., &amp; Hui, P. <i>Digital Government Research (dg.o '22)</i>, 105–117.</p></div></li>
+<li class="pub" data-t="conference" data-award><span class="y rep">2022</span><div><a class="t" href="https://doi.org/10.1145/3491140.3528274">When gamification spoils your learning: A qualitative case study of gamification misuse in a language-learning app</a><p class="m"><b>Mogavi, R. H.</b>, Guo, B., Zhang, Y., Haq, E.-U., Hui, P., &amp; Ma, X. <i>Learning @ Scale '22</i>, 175–188. <mark>Best Paper Honorable Mention</mark>.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2021</span><div><a class="t" href="https://doi.org/10.1145/3430895.3460126">Student barriers to active learning in synchronous online classes: Characterization, reflections, and suggestions</a><p class="m"><b>Mogavi, R. H.</b>, Zhao, Y., Haq, E.-U., Hui, P., &amp; Ma, X. <i>Learning @ Scale '21</i>, 101–115.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2020</span><div><a class="t" href="https://doi.org/10.1145/3341161.3342881">Effects of ego networks and communities on self-disclosure in an online social network</a><p class="m">Kwon, Y. D., <b>Mogavi, R. H.</b>, Haq, E.-U., Kwon, Y., Ma, X., &amp; Hui, P. <i>ASONAM '19</i>, 17–24.</p></div></li>
+<li class="pub" data-t="conference"><span class="y">2019</span><div><a class="t" href="https://doi.org/10.1007/978-3-030-29908-8_29">HRCR: Hidden Markov-based reinforcement to reduce churn in question answering forums</a><p class="m"><b>Mogavi, R. H.</b>, Gujar, S., Ma, X., &amp; Hui, P. <i>PRICAI 2019</i>, 364–376.</p></div></li>
+</ol>
+</div>
+<div class="pubgroup" data-g="other">
+<h3>Chapters, workshop papers, and preprints</h3>
+<ol class="pubs">
+<li class="pub" data-t="other"><span class="y">2024</span><div><a class="t" href="https://doi.org/10.1007/978-981-97-1298-4_7">Meta-in or meta-out of students with special needs: A systematic review on the use of metaverse in special education</a><p class="m">Altinay, F., Tlili, A., Altinay, Z., Dagli, G., Adedoyin, O. B., Huang, R., Xu, L., Jemni, M., <b>Mogavi, R. H.</b>, &amp; Metwally, A. H. S. In <i>Application of the Metaverse in Education</i>, 111–128. Springer.</p></div></li>
+<li class="pub" data-t="other"><span class="y rep">2024</span><div><a class="t" href="https://arxiv.org/abs/2404.16071">Augmenting the author: Exploring the potential of AI collaboration in academic writing</a><p class="m">Tu, J., Hadan, H., Wang, D. M., Sgandurra, S. A., <b>Mogavi, R. H.</b>, &amp; Nacke, L. E. <i>CHI '24 workshop on Generative AI and HCI (GenAICHI)</i>.</p></div></li>
+<li class="pub" data-t="other"><span class="y rep">2024</span><div><a class="t" href="https://arxiv.org/abs/2403.14665">Sora OpenAI's prelude: Social media perspectives on Sora OpenAI and the future of AI video generation</a><p class="m"><b>Mogavi, R. H.</b>, Wang, D., Tu, J., Hadan, H., Sgandurra, S. A., Hui, P., &amp; Nacke, L. E. <i>CHI '24 workshop on HCI and Human Factors Joining Forces to Meet the AI Interaction Challenge</i>.</p></div></li>
+<li class="pub" data-t="other"><span class="y">2023</span><div><a class="t" href="https://arxiv.org/abs/2301.06316">A Twitter dataset for Pakistani political discourse</a><p class="m">Haq, E.-U., Zia, H. B., <b>Mogavi, R. H.</b>, Tyson, G., Lu, Y. K., Braud, T., &amp; Hui, P. arXiv preprint.</p></div></li>
+<li class="pub" data-t="other"><span class="y rep">2023</span><div><a class="t" href="https://doi.org/10.14711/thesis-991013160255303412">Exploring user engagement and incentives in inquiry-based active learning and knowledge-sharing platforms</a><p class="m"><b>Mogavi, R. H.</b> Ph.D. thesis, Hong Kong University of Science and Technology.</p></div></li>
+</ol>
+</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <ul class="reach">
+      <li><a href="mailto:reza.mogavi@utoronto.ca">reza.mogavi@utoronto.ca</a></li>
+      <li><a href="https://scholar.google.com/citations?user=_CzMFZ0AAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/in/reza-hadi-mogavi/">LinkedIn</a></li>
+    </ul>
+    <span>Reza H. Mogavi, Toronto. Last updated December 2026</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // Publication filters
+  var btns = document.querySelectorAll('.filters button');
+  var pubs = document.querySelectorAll('.pub');
+  var groups = document.querySelectorAll('.pubgroup');
+  function apply(f) {
+    pubs.forEach(function (li) {
+      var ok = f === 'all' || (f === 'award' && li.hasAttribute('data-award')) || li.getAttribute('data-t') === f;
+      li.hidden = !ok;
+    });
+    groups.forEach(function (g) {
+      var prev = null, n = 0;
+      g.querySelectorAll('.pub').forEach(function (li) {
+        if (li.hidden) return;
+        n++;
+        var y = li.querySelector('.y');
+        y.classList.toggle('rep', y.textContent === prev);
+        prev = y.textContent;
+      });
+      g.hidden = !n;
+    });
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-f') === f ? 'true' : 'false'); });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-f')); }); });
+
+})();
+</script>
+</body>
+</html>
